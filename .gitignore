@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Datos locales de escritura (bitácora/notas se regeneran en runtime)
+tipos_consulta.json
+Notas_Solicitudes.json
+
+# OS
+.DS_Store
